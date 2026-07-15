@@ -1,0 +1,16 @@
+{
+  "cam_01": {
+    "restricted_zones": [
+      {
+        "name": "door_and_window_perimeter",
+        "polygon": [[100, 150], [500, 150], [500, 600], [100, 600]]
+      }
+    ],
+    "tripwires": [
+      {
+        "name": "perimeter_fence_top",
+        "line": [[50, 200], [650, 200]]
+      }
+    ]
+  }
+}
